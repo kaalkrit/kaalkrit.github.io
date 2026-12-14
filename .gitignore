@@ -1,2 +1,8 @@
-# Writings PDFs stay local until chosen for publication
+# Kept on this computer only, never pushed or published:
+# notes and readme files
+*.md
+README.txt
+# Writings PDFs, until chosen for publication
 kaalkrit_site/documents/Writings/
+# Gallery page, until there is a collection to show
+kaalkrit_site/gallery.html
