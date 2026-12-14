@@ -1,4 +1,5 @@
 name: Deploy kaalkrit_site to GitHub Pages
+# Requires Settings > Pages > Source = "GitHub Actions".
 
 on:
   push:
